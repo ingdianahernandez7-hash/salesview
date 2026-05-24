@@ -1,0 +1,48 @@
+# SalesView — Reglas del Proyecto
+
+## Design System
+
+### Colores
+- Fondo principal: `#F1F5F9`
+- Fondo de tarjetas: `#FFFFFF` con sombra `0 1px 3px rgba(0,0,0,0.1)`
+- Color primario: `#1E3A5F` (header, títulos, borde KPI)
+- Métrica positiva: `#10B981`
+- Métrica negativa: `#EF4444`
+- Texto principal: `#0F172A`
+- Texto secundario: `#64748B`
+- Bordes: `#E2E8F0`
+
+### Colores de categorías
+- Electrónica: `#3B82F6`
+- Ropa: `#8B5CF6`
+- Hogar: `#F59E0B`
+- Alimentos: `#10B981`
+- Deportes: `#EF4444`
+
+### Tipografía
+- Fuente: Inter, system-ui, sans-serif
+- KPIs: 28–32px, peso 700
+- Porcentajes de cambio: 14px, peso 600
+- Encabezados de tabla: 13px, peso 600, uppercase
+- Datos de tabla: 14px, peso 400
+- Montos en tabla: 14px, peso 600
+
+## Convenciones de código
+- Cada componente UI va en su propio archivo dentro de `src/components/`
+- Lógica de negocio y cálculos en `src/utils/`
+- Datos mockeados en `data/*.json` — solo lectura, sin edición desde la UI
+- Barras de progreso y desglose por categoría: CSS puro (div con width dinámico)
+- Formateo de montos: `toLocaleString('en-US')` con currency USD
+
+## Restricciones (NO incluir)
+- No login ni autenticación
+- No librerías de gráficos (Chart.js, Recharts, D3)
+- No exportar a PDF ni Excel
+- No modo oscuro
+- No APIs externas ni datos en tiempo real
+- No edición de datos desde la interfaz
+- No animaciones complejas (solo transiciones CSS 200ms)
+- No routing ni múltiples páginas
+- No tooltips ni popovers
+- No notificaciones ni alertas
+- No footer
